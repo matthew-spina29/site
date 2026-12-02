@@ -51,12 +51,12 @@ Instead of a page of text, the résumé is laid out along a tour of a city drawn
 
 <img src="docs/section-04.svg" width="100%" alt="04 Change history">
 
-| Version | Milestone |
+| Version | Changes |
 | :-- | :-- |
-| **v3.23** | Ready for the public: my own résumé, a contact form, a welcome page, and real browsers only |
-| **v3** | Two cities: a white city on a bay by day joins the street at night |
-| **v2** | A real city block, to scale: elevated trains overhead, traffic at the lights, people under umbrellas, and sound |
-| **v1** | Night Street: a rainy city block at night, built in real 3D |
-| **Concepts** | More than forty directions sketched and set aside before the first street |
+| **v3.23** | Public release. Added my résumé, a contact form, a welcome page and bot blocking. |
+| **v3** | Added a day city, a white city on a bay. Day and night show the same content. |
+| **v2** | Rebuilt the street as a to-scale city block with elevated trains, traffic, pedestrians and sound. |
+| **v1** | First version. A rainy street at night, built in 3D. |
+| **Concepts** | 40+ early designs, tried and dropped before v1. |
 
 <img src="docs/footer.svg" width="100%" alt="Thanks for visiting!">
