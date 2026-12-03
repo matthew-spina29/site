@@ -1,4 +1,4 @@
-<img src="docs/banner.jpg" width="100%" alt="Two cities side by side: a white city on a bay at noon, and a rainy street at night.">
+<img src="docs/banner.webp" width="100%" alt="Two cities side by side: a white city on a bay at noon, and a rainy street at night.">
 <img src="docs/title.svg" width="100%" alt="Matthew Spina. A portfolio you walk through: two cities, one résumé.">
 
 <p align="center">
