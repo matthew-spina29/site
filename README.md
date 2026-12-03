@@ -17,8 +17,8 @@ Instead of a page of text, the résumé is laid out along a tour of a city drawn
 
 <table>
 <tr>
-<td width="50%"><img src="docs/day.jpg" width="100%" alt="The day city: the intro stop on a rooftop garden above white towers on a bay."></td>
-<td width="50%"><img src="docs/night.jpg" width="100%" alt="The night city: the projects stop on a lit pier at night."></td>
+<td width="50%"><img src="docs/day.webp" width="100%" alt="The day city: the intro stop on a rooftop garden above white towers on a bay."></td>
+<td width="50%"><img src="docs/night.webp" width="100%" alt="The night city: the projects stop on a lit pier at night."></td>
 </tr>
 <tr>
 <td align="center"><sub>By day</sub></td>
